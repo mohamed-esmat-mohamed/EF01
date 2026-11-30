@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Common/Common.csproj" />
+  <Project Path="ConsoleApp13/ConsoleApp13.csproj" />
+</Solution>

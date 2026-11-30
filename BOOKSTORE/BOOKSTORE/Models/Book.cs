@@ -8,7 +8,7 @@ public class Book
     public string ISBN { get; set; } = string.Empty;
     public decimal Price { get; set; }
 
-    public int NumberOfPages { get; set; }
+    public int NumberOfPages { get; set; } 
 
     public int PublishedYear { get; set; }
 

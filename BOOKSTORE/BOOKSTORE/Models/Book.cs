@@ -15,7 +15,7 @@ public class Book
     public bool IsInStock { get; set; }
 
     public int AuthorCode { get; set; }
-
+    
     public Author Author { get; set; }
 
     public int CategoryCode { get; set; }
